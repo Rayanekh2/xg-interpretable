@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Large data files
+shots_360_with_frames.pkl
+data/shots_360_with_frames.pkl
+data/processed/
+*.pkl
+*.pt
+
+# Model weights & training artefacts
+data/models/
+
+# Claude session files
+.claude/
